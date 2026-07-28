@@ -1,0 +1,32 @@
+<resources>
+    <string name="app_name">Grocery Planner</string>
+
+    <!-- Home Fragment -->
+    <string name="home_title">Grocery Planner</string>
+    <string name="total_items_label">Total Items to Buy</string>
+    <string name="add_new_item_btn">Add New Item</string>
+    <string name="view_list_btn">View Grocery List</string>
+
+    <!-- Add Item Fragment -->
+    <string name="add_item_title">Add Grocery Item</string>
+    <string name="item_name_hint">Item Name</string>
+    <string name="quantity_hint">Quantity</string>
+    <string name="category_hint">Category</string>
+    <string name="comments_hint">Comments</string>
+    <string name="save_item_btn">Save Item</string>
+    <string name="error_name_required">Item name is required</string>
+    <string name="error_quantity_required">Quantity is required</string>
+    <string name="item_added_success">Item added successfully!</string>
+    <string name="fix_errors_message">Please correct the errors above</string>
+
+    <!-- Item List Fragment -->
+    <string name="back_home_btn">Back to Home</string>
+
+    <!-- Detail Fragment -->
+    <string name="qty_label">Qty: %1$s</string>
+    <string name="category_label">Category: %1$s</string>
+    <string name="tips_comments_title">💡 Shopping Tips &amp; Comments</string>
+    <string name="no_tips_message">No tips added for this item yet.</string>
+    <string name="back_to_list_btn">← Back to Grocery List</string>
+    <string name="item_not_found_error">Error: Item not found</string>
+</resources>
